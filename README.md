@@ -7,6 +7,7 @@
 </div>
 
 <p align="center">
+  <a href="http://150.158.86.244/Komi-Store-1.9.4.apk">Komi-Store-1.9.4.apk</a>
  <a href="https://github.com/komi-store/komi-store/releases/latest">
   <img src="https://api.github-store.org/v1/badge/komi-store/komi-store/downloads/5/2?label=Downloads%20:" alt="Downloads"/>
 </a>
